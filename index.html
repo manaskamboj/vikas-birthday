@@ -3,78 +3,147 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>COMMING SOON</title>
-  <style>  
-    body {
+  <title>Xcelerate Knowledge — Coming Soon</title>
+  <style>
+    * {
+      box-sizing: border-box;
       margin: 0;
+      padding: 0;
+    }
+
+    body {
       min-height: 100vh;
       display: flex;
       align-items: center;
       justify-content: center;
-      background: radial-gradient(circle at top, #132c52, #071224);
-      color: #ffffff;
-      font-family: Arial, Helvetica, sans-serif;
-      text-align: center;
       padding: 24px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: #ffffff;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(30, 120, 225, 0.45), transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(10, 60, 145, 0.55), transparent 55%),
+        linear-gradient(135deg, #06285a 0%, #093b82 55%, #051e45 100%);
     }
+
     .card {
-      max-width: 520px;
       width: 100%;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(245, 196, 81, 0.45);
+      max-width: 460px;
+      padding: 40px 32px;
       border-radius: 20px;
-      padding: 36px 24px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      text-align: center;
+      background: rgba(16, 78, 168, 0.36);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1.5px solid rgba(125, 225, 255, 0.55);
+      box-shadow:
+        0 0 24px rgba(80, 205, 255, 0.22),
+        0 20px 45px rgba(0, 12, 36, 0.45);
     }
-    .logo-img {
-      width: 120px;
-      height: 120px;
-      object-fit: cover;
-      border-radius: 50%;
-      border: 3px solid #f5c451;
-      margin-bottom: 16px;
+
+    .logo-wrap {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 18px;
+      filter: drop-shadow(0 0 12px rgba(95, 225, 255, 0.55));
     }
-    .badge {
-      display: inline-block;
-      color: #f5c451;
-      font-size: 13px;
-      letter-spacing: 2px;
+
+    .brand-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
       text-transform: uppercase;
+      color: #d8f4ff;
       margin-bottom: 10px;
     }
+
     h1 {
-      margin: 6px 0 12px;
-      font-size: 32px;
-      color: #f7d377;
-    }
-    p {
-      margin: 0 auto 14px;
-      line-height: 1.6;
-      color: #dce6f7;
-      font-size: 16px;
-    }
-    .brand {
-      margin-top: 20px;
-      font-weight: bold;
+      font-size: 2.35rem;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 10px;
       color: #ffffff;
-      font-size: 15px;
-      letter-spacing: 1px;
+    }
+
+    .tagline {
+      font-size: 0.92rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #7ee8ff;
+      margin-bottom: 20px;
+    }
+
+    .description {
+      font-size: 0.98rem;
+      line-height: 1.6;
+      color: rgba(240, 249, 255, 0.92);
+      margin-bottom: 28px;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      padding: 12px 28px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #052248;
+      background: #7ae8ff;
+      box-shadow: 0 0 18px rgba(122, 232, 255, 0.65);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+    }
+
+    .cta-btn:hover {
+      background: #9cf0ff;
+      transform: translateY(-1px);
+      box-shadow: 0 0 24px rgba(122, 232, 255, 0.9);
+    }
+
+    .note {
+      margin-top: 16px;
+      font-size: 0.82rem;
+      color: rgba(210, 236, 255, 0.78);
+      min-height: 1.2em;
     }
   </style>
 </head>
 <body>
-  <div class="card">
-    <!-- Optional: Put logo.png in the same folder to display the logo -->
-    <!-- <img src="logo.png" alt="Xcelerate Knowledge Logo" class="logo-img" /> -->
-    <div class="badge">Birthday Surprise</div>
-    <h1>Happy Birthday, Vikas!</h1>
-    <p>
-      Wishing you MASSIVE GROWTH, SHARP INSIGHTS, & UNSTOPPABLE SUCCESS on your journey ahead.
+  <main class="card">
+    <div class="logo-wrap" aria-hidden="true">
+      <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="boltGrad" x1="14" y1="10" x2="48" y2="54" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#FFFFFF" />
+            <stop offset="100%" stop-color="#7AE8FF" />
+          </linearGradient>
+        </defs>
+        <path d="M29 8L14 34H27L23 56L41 28H28L35 8H29Z" fill="url(#boltGrad)" />
+        <path d="M36 46L49 24M49 24H39M49 24V34" stroke="#7AE8FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </div>
+
+    <div class="brand-label">Xcelerate Knowledge</div>
+    <h1>Coming Soon</h1>
+    <div class="tagline">Finance &amp; Market Insights</div>
+
+    <p class="description">
+      A learning space for finance and market concepts. Built purely for education — not financial advice or trading.
     </p>
-    <p>
-      This domain is officially yours—built for big dreams and future milestones. From Your Bhai & Bhabhi. Happy 24th Birthday.
-    </p>
-    <div class="brand">XCELERATE KNOWLEDGE</div>
-  </div>
+
+    <a href="#connect" id="stayConnectedBtn" class="cta-btn">Stay Connected</a>
+    <p id="connectStatus" class="note"></p>
+  </main>
+
+  <script>
+    const btn = document.getElementById("stayConnectedBtn");
+    const statusText = document.getElementById("connectStatus");
+
+    btn.addEventListener("click", function (event) {
+      event.preventDefault();
+      // Replace the URL below with your channel, social link, or mailto link when ready
+      statusText.textContent = "Educational updates & channel links launching soon.";
+    });
+  </script>
 </body>
 </html>

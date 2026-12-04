@@ -45,12 +45,12 @@
     }
 
     .logo-badge {
-      width: 132px;
-      height: 132px;
+      width: 136px;
+      height: 136px;
       margin: 0 auto 22px;
       border-radius: 50%;
       overflow: hidden;
-      border: 3px solid #e6be6a;
+      border: 2px solid #e6be6a;
       box-shadow:
         0 0 22px rgba(235, 188, 86, 0.55),
         0 0 42px rgba(212, 160, 56, 0.25);
@@ -64,12 +64,14 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      transform: scale(1.38);
+      transform-origin: center center;
       display: block;
     }
 
     .logo-badge.compact {
-      width: 96px;
-      height: 96px;
+      width: 100px;
+      height: 100px;
       margin-bottom: 18px;
     }
 
@@ -108,7 +110,6 @@
       box-shadow: 0 0 26px rgba(238, 194, 96, 0.65);
     }
 
-    /* Countdown View Styles */
     .countdown-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -232,7 +233,6 @@
     const stayConnectedBtn = document.getElementById("stayConnectedBtn");
     const backBtn = document.getElementById("backBtn");
 
-    // Target: December 9, 2026 at 12:00:00 AM IST (+05:30)
     const targetDate = new Date("2026-12-09T00:00:00+05:30").getTime();
 
     const daysEl = document.getElementById("days");

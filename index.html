@@ -20,130 +20,268 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       color: #ffffff;
       background:
-        radial-gradient(circle at 20% 20%, rgba(30, 120, 225, 0.45), transparent 50%),
-        radial-gradient(circle at 80% 80%, rgba(10, 60, 145, 0.55), transparent 55%),
-        linear-gradient(135deg, #06285a 0%, #093b82 55%, #051e45 100%);
+        radial-gradient(circle at 18% 20%, rgba(212, 162, 62, 0.16), transparent 42%),
+        radial-gradient(circle at 82% 82%, rgba(212, 162, 62, 0.14), transparent 45%),
+        linear-gradient(145deg, #061529 0%, #0a2240 52%, #040d1a 100%);
     }
 
     .card {
       width: 100%;
-      max-width: 460px;
+      max-width: 480px;
       padding: 40px 32px;
-      border-radius: 20px;
+      border-radius: 22px;
       text-align: center;
-      background: rgba(16, 78, 168, 0.36);
+      background: rgba(11, 31, 58, 0.68);
       backdrop-filter: blur(14px);
       -webkit-backdrop-filter: blur(14px);
-      border: 1.5px solid rgba(125, 225, 255, 0.55);
+      border: 1.5px solid rgba(232, 190, 96, 0.5);
       box-shadow:
-        0 0 24px rgba(80, 205, 255, 0.22),
-        0 20px 45px rgba(0, 12, 36, 0.45);
+        0 0 28px rgba(218, 168, 66, 0.18),
+        0 22px 48px rgba(0, 6, 16, 0.65);
     }
 
-    .logo-wrap {
-      display: inline-flex;
+    .hidden {
+      display: none;
+    }
+
+    .logo-badge {
+      width: 132px;
+      height: 132px;
+      margin: 0 auto 22px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid #e6be6a;
+      box-shadow:
+        0 0 22px rgba(235, 188, 86, 0.55),
+        0 0 42px rgba(212, 160, 56, 0.25);
+      background: #081c36;
+      display: flex;
       align-items: center;
       justify-content: center;
-      margin-bottom: 18px;
-      filter: drop-shadow(0 0 12px rgba(95, 225, 255, 0.55));
     }
 
-    .brand-label {
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
-      color: #d8f4ff;
-      margin-bottom: 10px;
+    .logo-badge img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .logo-badge.compact {
+      width: 96px;
+      height: 96px;
+      margin-bottom: 18px;
     }
 
     h1 {
-      font-size: 2.35rem;
+      font-size: 2.3rem;
       font-weight: 700;
       line-height: 1.15;
-      margin-bottom: 10px;
+      margin-bottom: 14px;
       color: #ffffff;
-    }
-
-    .tagline {
-      font-size: 0.92rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: #7ee8ff;
-      margin-bottom: 20px;
     }
 
     .description {
       font-size: 0.98rem;
-      line-height: 1.6;
-      color: rgba(240, 249, 255, 0.92);
+      line-height: 1.62;
+      color: rgba(238, 245, 255, 0.9);
       margin-bottom: 28px;
     }
 
     .cta-btn {
       display: inline-block;
-      padding: 12px 28px;
+      padding: 12px 30px;
+      border: none;
       border-radius: 999px;
-      text-decoration: none;
+      cursor: pointer;
       font-size: 0.95rem;
       font-weight: 700;
-      color: #052248;
-      background: #7ae8ff;
-      box-shadow: 0 0 18px rgba(122, 232, 255, 0.65);
-      transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+      color: #091628;
+      background: linear-gradient(135deg, #f3d286 0%, #d9a23b 55%, #b88122 100%);
+      box-shadow: 0 0 20px rgba(232, 184, 82, 0.45);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
     }
 
     .cta-btn:hover {
-      background: #9cf0ff;
+      filter: brightness(1.06);
       transform: translateY(-1px);
-      box-shadow: 0 0 24px rgba(122, 232, 255, 0.9);
+      box-shadow: 0 0 26px rgba(238, 194, 96, 0.65);
     }
 
-    .note {
-      margin-top: 16px;
-      font-size: 0.82rem;
-      color: rgba(210, 236, 255, 0.78);
-      min-height: 1.2em;
+    /* Countdown View Styles */
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin: 22px 0 20px;
+    }
+
+    .time-box {
+      padding: 14px 8px;
+      border-radius: 14px;
+      background: rgba(5, 16, 32, 0.72);
+      border: 1px solid rgba(232, 190, 96, 0.38);
+      box-shadow: inset 0 0 12px rgba(226, 178, 76, 0.12);
+    }
+
+    .time-value {
+      display: block;
+      font-size: 1.75rem;
+      font-weight: 700;
+      line-height: 1.1;
+      color: #f0c975;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .time-label {
+      display: block;
+      margin-top: 6px;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(232, 240, 252, 0.84);
+    }
+
+    .launch-date {
+      font-size: 0.86rem;
+      color: rgba(232, 240, 252, 0.85);
+      margin-bottom: 24px;
+    }
+
+    .back-btn {
+      display: inline-block;
+      padding: 10px 22px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #f0c975;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(232, 190, 96, 0.45);
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .back-btn:hover {
+      background: rgba(232, 190, 96, 0.16);
+      border-color: #f0c975;
+    }
+
+    @media (max-width: 400px) {
+      .card {
+        padding: 32px 20px;
+      }
+      .time-value {
+        font-size: 1.4rem;
+      }
     }
   </style>
 </head>
 <body>
-  <main class="card">
-    <div class="logo-wrap" aria-hidden="true">
-      <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <defs>
-          <linearGradient id="boltGrad" x1="14" y1="10" x2="48" y2="54" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stop-color="#FFFFFF" />
-            <stop offset="100%" stop-color="#7AE8FF" />
-          </linearGradient>
-        </defs>
-        <path d="M29 8L14 34H27L23 56L41 28H28L35 8H29Z" fill="url(#boltGrad)" />
-        <path d="M36 46L49 24M49 24H39M49 24V34" stroke="#7AE8FF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
-      </svg>
+
+  <!-- Page 1: Coming Soon Intro -->
+  <main id="introView" class="card">
+    <div class="logo-badge">
+      <img src="logo.png" alt="Xcelerate Knowledge — Finance & Market Insights logo" />
     </div>
 
-    <div class="brand-label">Xcelerate Knowledge</div>
     <h1>Coming Soon</h1>
-    <div class="tagline">Finance &amp; Market Insights</div>
 
     <p class="description">
-      A learning space for finance and market concepts.  We are building a dedicated hub for actionable market intelligence & market analysis.
+      A learning space for finance and market concepts. Built purely for education — not financial advice or trading.
     </p>
 
-    <a href="#connect" id="stayConnectedBtn" class="cta-btn">Stay Connected</a>
-    <p id="connectStatus" class="note"></p>
+    <button type="button" id="stayConnectedBtn" class="cta-btn">Stay Connected</button>
   </main>
 
-  <script>
-    const btn = document.getElementById("stayConnectedBtn");
-    const statusText = document.getElementById("connectStatus");
+  <!-- Page 2: Live In Reverse Countdown -->
+  <section id="countdownView" class="card hidden" aria-live="polite">
+    <div class="logo-badge compact">
+      <img src="logo.png" alt="Xcelerate Knowledge — Finance & Market Insights logo" />
+    </div>
 
-    btn.addEventListener("click", function (event) {
-      event.preventDefault();
-      // Replace the URL below with your channel, social link, or mailto link when ready
-      statusText.textContent = "Educational updates & channel links launching soon.";
+    <h1>Live In</h1>
+
+    <div class="countdown-grid">
+      <div class="time-box">
+        <span id="days" class="time-value">00</span>
+        <span class="time-label">Days</span>
+      </div>
+      <div class="time-box">
+        <span id="hours" class="time-value">00</span>
+        <span class="time-label">Hours</span>
+      </div>
+      <div class="time-box">
+        <span id="minutes" class="time-value">00</span>
+        <span class="time-label">Mins</span>
+      </div>
+      <div class="time-box">
+        <span id="seconds" class="time-value">00</span>
+        <span class="time-label">Secs</span>
+      </div>
+    </div>
+
+    <p id="launchMessage" class="launch-date">Launching December 9 at 12:00 AM IST</p>
+
+    <button type="button" id="backBtn" class="back-btn">&larr; Back</button>
+  </section>
+
+  <script>
+    const introView = document.getElementById("introView");
+    const countdownView = document.getElementById("countdownView");
+    const stayConnectedBtn = document.getElementById("stayConnectedBtn");
+    const backBtn = document.getElementById("backBtn");
+
+    // Target: December 9, 2026 at 12:00:00 AM IST (+05:30)
+    const targetDate = new Date("2026-12-09T00:00:00+05:30").getTime();
+
+    const daysEl = document.getElementById("days");
+    const hoursEl = document.getElementById("hours");
+    const minutesEl = document.getElementById("minutes");
+    const secondsEl = document.getElementById("seconds");
+    const launchMessageEl = document.getElementById("launchMessage");
+
+    function pad(num) {
+      return String(num).padStart(2, "0");
+    }
+
+    function updateCountdown() {
+      const now = Date.now();
+      const distance = targetDate - now;
+
+      if (distance <= 0) {
+        daysEl.textContent = "00";
+        hoursEl.textContent = "00";
+        minutesEl.textContent = "00";
+        secondsEl.textContent = "00";
+        launchMessageEl.textContent = "We are now live!";
+        return;
+      }
+
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      daysEl.textContent = pad(days);
+      hoursEl.textContent = pad(hours);
+      minutesEl.textContent = pad(minutes);
+      secondsEl.textContent = pad(seconds);
+    }
+
+    stayConnectedBtn.addEventListener("click", function () {
+      introView.classList.add("hidden");
+      countdownView.classList.remove("hidden");
+      updateCountdown();
     });
+
+    backBtn.addEventListener("click", function () {
+      countdownView.classList.add("hidden");
+      introView.classList.remove("hidden");
+    });
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
   </script>
 </body>
 </html>
